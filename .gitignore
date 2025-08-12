@@ -1,9 +1,10 @@
 # File konfigurasi lokal
 config.php
 
-# File dokumentasi development
+# File dokumentasi development (kecuali yang penting)
 *.md
 !README.md
+!DEPLOYMENT.md
 
 # File SQL sementara
 add_role_column.sql
