@@ -107,57 +107,9 @@ KreasiKita/
 └── db_toko.sql           # Database structure
 ```
 
-## 🔒 **Security Features**
-
-- **Password hashing** dengan PHP password_hash()
-- **SQL injection protection** dengan mysqli_real_escape_string()
-- **Session security** management
-- **File upload validation**
-- **Role-based access control**
-
-## 🎨 **Screenshots**
-
-### Homepage
-Modern product catalog dengan blue gradient theme
-
-### Admin Panel
-Professional interface untuk manage produk dengan file upload
-
-### Shopping Cart
-Cart system dengan stock validation dan payment options
-
-## 🔧 **Development**
-
-### **Local Development Setup**
-1. Install XAMPP
-2. Clone repository ke `htdocs/`
-3. Setup database
-4. Start Apache & MySQL
-5. Access via browser
-
-### **Contributing**
-1. Fork repository
-2. Create feature branch
-3. Commit changes
-4. Push to branch
-5. Create Pull Request
-
-## 📞 **Support**
-
-Jika ada pertanyaan atau bug report:
-- **GitHub Issues**: [Create Issue](https://github.com/TsabitahEl/Website-Toko-Online/issues)
-- **Email**: info@kreasikita.com
-
-## 📄 **License**
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## 👨‍💻 **Author**
 
 **TsabitahEl**
 - GitHub: [@TsabitahEl](https://github.com/TsabitahEl)
 - Repository: [Website-Toko-Online](https://github.com/TsabitahEl/Website-Toko-Online)
 
----
-
-⭐ **Jika project ini membantu, berikan star di GitHub!** ⭐
