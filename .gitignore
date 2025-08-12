@@ -1,0 +1,33 @@
+# File konfigurasi lokal
+config.php
+
+# File dokumentasi development
+*.md
+!README.md
+
+# File SQL sementara
+add_role_column.sql
+check_users_table.sql
+fix_transactions_date.sql
+
+# Folder upload temporary
+assets/images/products/*.tmp
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
